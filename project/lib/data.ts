@@ -313,6 +313,15 @@ export const experiences = [
 
 export const certifications = [
   {
+    id: 9,
+    name: 'Cybersecurity Fundamentals',
+    issuer: 'IBM SkillsBuild',
+    year: '2026',
+    icon: 'ShieldCheck',
+    color: 'from-blue-700 to-cyan-500',
+    verify: 'https://www.credly.com/badges/e239db8b-7abe-43e3-a278-7d8a1c6afdb0',
+  },
+  {
     id: 1,
     name: 'Certifié en Data Analyse',
     issuer: 'Yeko Elite — École Supérieure de formation',

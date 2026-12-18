@@ -21,7 +21,7 @@ export function Skills() {
         <SectionHeading
           badge="Compétences"
           title={<>Une expertise <span className="gradient-text">multidisciplinaire</span></>}
-          subtitle="Maîtrise d'un large éventail de technologies couvrant le développement, la data, les réseaux, la sécurité et l'audiovisuel."
+          subtitle="Maîtrise d'un large éventail de technologies couvrant le développement, la data, les réseaux, la sécurité (certification Cybersecurity Fundamentals) et l'audiovisuel."
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-[280px_1fr]">
