@@ -206,7 +206,7 @@ export const projects = [
     title: "Développement d'application web — Coryas",
     description: "Participation à la conception et au développement d'application web en équipe. Collaboration sur les modules front-end.",
     category: 'Développement',
-    image: '/projets/coryas-web.jpg',
+    image: '/projets/coryas-web-2.jpeg',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Angular', 'Git'],
     date: '2024',
     github: 'https://github.com/jiressekieme',
