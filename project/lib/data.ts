@@ -228,7 +228,7 @@ export const projects = [
     title: 'Installation infrastructure réseau',
     description: "Déploiement d'une infrastructure réseau complète : câblage RJ45, configuration d'équipements et adressage IP.",
     category: 'Réseaux',
-    image: '/projets/reseau.jpg',
+    image: '/projets/reseau.jpeg',
     technologies: ['Câblage RJ45', 'Fibre optique', 'TCP/IP', 'VLAN'],
     date: '2025',
     github: 'https://github.com/jiressekieme',
