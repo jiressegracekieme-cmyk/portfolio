@@ -239,7 +239,7 @@ export const projects = [
     title: 'Système de vidéosurveillance CCTV',
     description: "Installation et maintenance d'un système de vidéosurveillance IP pour sécurisation de locaux professionnels.",
     category: 'Sécurité',
-    image: '/projets/cctv.jpg',
+    image: '/projets/cctv-2.jpeg',
     technologies: ['Caméras IP', 'DVR/NVR', 'Réseau PoE', 'CCTV'],
     date: '2025',
     github: 'https://github.com/jiressekieme',
