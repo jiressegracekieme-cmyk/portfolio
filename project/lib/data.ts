@@ -217,7 +217,7 @@ export const projects = [
     title: 'Captation & diffusion événements live',
     description: "Captation vidéo et diffusion en direct de conférences et cérémonies. Mise en place de la sonorisation et des équipements AV.",
     category: 'Audiovisuel',
-    image: '/projets/captation-live-2.jpg',
+    image: '/projets/captation-live.jpeg',
     technologies: ['Caméras pro', 'Système audio', 'Écrans LED', 'Vidéoprojecteur'],
     date: '2024',
     github: 'https://github.com/jiressekieme',
