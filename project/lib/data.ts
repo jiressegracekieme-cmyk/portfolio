@@ -169,6 +169,17 @@ export const projectCategories = ['Tous', 'Développement', 'Data', 'Réseaux', 
 
 export const projects = [
   {
+    id: 7,
+    title: 'Kobota Gestion',
+    description: "Application de gestion destinée à aider les commerçants à organiser et suivre leur activité depuis une interface unique.",
+    category: 'Développement',
+    image: 'https://images.pexels.com/photos/590020/pexels-photo-590020.jpeg?auto=compress&cs=tinysrgb&w=800',
+    technologies: ['React', 'Vite', 'JavaScript', 'CSS'],
+    date: '2026',
+    github: '',
+    demo: 'https://kobota-gestion.pages.dev',
+  },
+  {
     id: 1,
     title: 'Dashboard Data Analyse — Yeko Elite',
     description: "Création de tableaux de bord interactifs avec Power BI pour visualiser les KPIs et analyser les données de l'entreprise.",
@@ -313,6 +324,15 @@ export const experiences = [
 
 export const certifications = [
   {
+    id: 10,
+    name: 'Exploration de la cybersécurité',
+    issuer: 'IBM SkillsBuild',
+    year: '2026',
+    icon: 'ShieldCheck',
+    color: 'from-blue-700 to-cyan-500',
+    verify: '/certificats/ibm-exploration-cybersecurite.pdf',
+  },
+  {
     id: 9,
     name: 'Cybersecurity Fundamentals',
     issuer: 'IBM SkillsBuild',
@@ -320,6 +340,15 @@ export const certifications = [
     icon: 'ShieldCheck',
     color: 'from-blue-700 to-cyan-500',
     verify: 'https://www.credly.com/badges/e239db8b-7abe-43e3-a278-7d8a1c6afdb0',
+  },
+  {
+    id: 11,
+    name: 'Introduction à l\'IA générative en action',
+    issuer: 'IBM SkillsBuild',
+    year: '2026',
+    icon: 'GraduationCap',
+    color: 'from-cyan-500 to-sky-400',
+    verify: '/certificats/ibm-ia-generative.pdf',
   },
   {
     id: 1,

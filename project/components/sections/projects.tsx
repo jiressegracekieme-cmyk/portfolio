@@ -90,15 +90,17 @@ export function Projects() {
                   </div>
 
                   <div className="mt-5 flex gap-3">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-                    >
-                      <Github className="h-4 w-4" />
-                      Code
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                      >
+                        <Github className="h-4 w-4" />
+                        Code
+                      </a>
+                    )}
                     <a
                       href={project.demo}
                       target="_blank"
