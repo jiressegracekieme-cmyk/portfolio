@@ -195,7 +195,7 @@ export const projects = [
     title: "Projet d'analyse de données — Yeko Elite",
     description: "Collecte, nettoyage et analyse de données avec Python. Création de visualisations et rapports pour aide à la décision.",
     category: 'Data',
-    image: '/projets/yeko-analyse.jpg',
+    image: '/projets/yeko-analyse-2.jpeg',
     technologies: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Streamlit'],
     date: '2024',
     github: 'https://github.com/jiressekieme',
