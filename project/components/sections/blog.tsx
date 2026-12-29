@@ -1,7 +1,8 @@
 'use client';
 
+import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Calendar, Clock, ArrowRight } from 'lucide-react';
+import { Calendar, Clock, ArrowRight, Database } from 'lucide-react';
 import { Reveal, SectionHeading } from '@/components/animation-helpers';
 import { blogPosts } from '@/lib/data';
 import Image from 'next/image';
@@ -13,6 +14,29 @@ const categoryColors: Record<string, string> = {
   'Cybersécurité': 'from-blue-700 to-cyan-500',
   'Sécurité': 'from-slate-600 to-slate-400',
 };
+
+function BlogPostImage({ src, alt }: { src: string; alt: string }) {
+  const [unavailable, setUnavailable] = useState(false);
+
+  if (unavailable) {
+    return (
+      <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-blue-700 to-cyan-500">
+        <Database className="h-12 w-12 text-white/90" aria-hidden="true" />
+      </div>
+    );
+  }
+
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      fill
+      onError={() => setUnavailable(true)}
+      className="object-cover transition-transform duration-300 group-hover:scale-105"
+      sizes="(max-width: 768px) 100vw, 400px"
+    />
+  );
+}
 
 export function Blog() {
   return (
@@ -32,13 +56,10 @@ export function Blog() {
                 whileHover={{ y: -6 }}
                 className="group glass rounded-3xl overflow-hidden h-full hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300"
               >
-                <div className="relative h-44 overflow-hidden">
-                  <Image
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <BlogPostImage
                     src={post.image}
                     alt={post.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                    sizes="(max-width: 768px) 100vw, 400px"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-dark-navy/70 to-transparent" />
                   <span className={`absolute top-3 left-3 rounded-full bg-gradient-to-r ${categoryColors[post.category] ?? 'from-blue-600 to-blue-400'} px-3 py-1 text-xs font-medium text-white`}>

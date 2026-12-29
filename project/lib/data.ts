@@ -432,7 +432,7 @@ export const blogPosts = [
     category: 'Data Science',
     date: '10 Mai 2025',
     readTime: '8 min',
-    image: 'https://images.pexels.com/photos/669621/pexels-photo-669621.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/blog/python-data-science.jpeg',
     tags: ['Python', 'Pandas', 'Data'],
   },
   {
@@ -442,7 +442,7 @@ export const blogPosts = [
     category: 'Data Science',
     date: '2 Mai 2025',
     readTime: '10 min',
-    image: 'https://images.pexels.com/photos/590020/pexels-photo-590020.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/blog/dashboard-power-bi.jpeg',
     tags: ['Power BI', 'BI', 'KPI'],
   },
   {
@@ -452,7 +452,7 @@ export const blogPosts = [
     category: 'Développement Web',
     date: '20 Avr 2025',
     readTime: '9 min',
-    image: 'https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/blog/angular-debutants.jpeg',
     tags: ['Angular', 'JavaScript', 'Web'],
   },
   {
