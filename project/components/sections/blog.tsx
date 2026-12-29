@@ -27,14 +27,24 @@ function BlogPostImage({ src, alt }: { src: string; alt: string }) {
   }
 
   return (
-    <Image
-      src={src}
-      alt={alt}
-      fill
-      onError={() => setUnavailable(true)}
-      className="object-cover transition-transform duration-300 group-hover:scale-105"
-      sizes="(max-width: 768px) 100vw, 400px"
-    />
+    <>
+      <Image
+        src={src}
+        alt=""
+        fill
+        aria-hidden="true"
+        className="object-cover blur-2xl scale-110 opacity-40"
+        sizes="(max-width: 768px) 100vw, 400px"
+      />
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        onError={() => setUnavailable(true)}
+        className="z-10 object-contain object-center"
+        sizes="(max-width: 768px) 100vw, 400px"
+      />
+    </>
   );
 }
 
@@ -53,16 +63,15 @@ export function Blog() {
           {blogPosts.map((post, i) => (
             <Reveal key={post.id} delay={i * 0.08}>
               <motion.article
-                whileHover={{ y: -6 }}
-                className="group glass rounded-3xl overflow-hidden h-full hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300"
+                className="group glass rounded-3xl overflow-hidden h-full hover:border-blue-400/60 hover:ring-1 hover:ring-blue-400/60 transition-all duration-300"
               >
-                <div className="relative aspect-[16/10] overflow-hidden">
+                <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
                   <BlogPostImage
                     src={post.image}
                     alt={post.title}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-dark-navy/70 to-transparent" />
-                  <span className={`absolute top-3 left-3 rounded-full bg-gradient-to-r ${categoryColors[post.category] ?? 'from-blue-600 to-blue-400'} px-3 py-1 text-xs font-medium text-white`}>
+                  <div className="absolute inset-0 z-20 bg-gradient-to-t from-dark-navy/70 to-transparent" />
+                  <span className={`absolute top-3 left-3 z-30 rounded-full bg-gradient-to-r ${categoryColors[post.category] ?? 'from-blue-600 to-blue-400'} px-3 py-1 text-xs font-medium text-white`}>
                     {post.category}
                   </span>
                 </div>
@@ -78,7 +87,7 @@ export function Blog() {
                       {post.readTime}
                     </span>
                   </div>
-                  <h3 className="mt-3 text-base font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">
+                  <h3 className="mt-3 text-base font-bold leading-snug line-clamp-2">
                     {post.title}
                   </h3>
                   <p className="mt-2 text-sm text-muted-foreground leading-relaxed line-clamp-2">
@@ -92,7 +101,7 @@ export function Blog() {
                         </span>
                       ))}
                     </div>
-                    <ArrowRight className="h-4 w-4 text-primary group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="h-4 w-4 text-primary" />
                   </div>
                 </div>
               </motion.article>

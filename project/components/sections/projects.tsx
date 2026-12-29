@@ -60,27 +60,37 @@ export function Projects() {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.4, delay: i * 0.05 }}
-                  whileHover={{ y: -6 }}
-                  className="group glass rounded-3xl overflow-hidden hover:border-blue-400/60 hover:ring-1 hover:ring-blue-400/60 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300"
+                  className="group glass rounded-3xl overflow-hidden hover:border-blue-400/60 hover:ring-1 hover:ring-blue-400/60 transition-all duration-300"
                 >
-                  <div className="relative aspect-[16/10] overflow-hidden">
+                  <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
                     {failedImages.includes(project.id) ? (
                       <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-slate-950 via-blue-950 to-blue-900">
                         <CategoryIcon className="h-12 w-12 text-blue-300" aria-hidden="true" />
                       </div>
                     ) : (
-                      <Image
-                        src={project.image}
-                        alt={project.title}
-                        fill
-                        loading="lazy"
-                        onError={() => setFailedImages((failed) => [...failed, project.id])}
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
-                        sizes="(max-width: 768px) 100vw, 400px"
-                      />
+                      <>
+                        <Image
+                          src={project.image}
+                          alt=""
+                          fill
+                          loading="lazy"
+                          aria-hidden="true"
+                          className="object-cover blur-2xl scale-110 opacity-40"
+                          sizes="(max-width: 768px) 100vw, 400px"
+                        />
+                        <Image
+                          src={project.image}
+                          alt={project.title}
+                          fill
+                          loading="lazy"
+                          onError={() => setFailedImages((failed) => [...failed, project.id])}
+                          className="z-10 object-contain object-center"
+                          sizes="(max-width: 768px) 100vw, 400px"
+                        />
+                      </>
                     )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-dark-navy/80 via-transparent to-transparent" />
-                    <span className="absolute top-3 left-3 rounded-full bg-primary/90 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                    <div className="absolute inset-0 z-20 bg-gradient-to-t from-dark-navy/80 via-transparent to-transparent" />
+                    <span className="absolute top-3 left-3 z-30 rounded-full bg-primary/90 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
                       {project.category}
                     </span>
                   </div>
@@ -90,7 +100,7 @@ export function Projects() {
                       <Calendar className="h-3.5 w-3.5" />
                       {project.date}
                     </div>
-                    <h3 className="text-lg font-bold group-hover:text-primary transition-colors">
+                    <h3 className="text-lg font-bold">
                       {project.title}
                     </h3>
                     <p className="mt-2 text-sm text-muted-foreground leading-relaxed line-clamp-2">
