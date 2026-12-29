@@ -167,7 +167,20 @@ export const services = [
 
 export const projectCategories = ['Tous', 'Développement', 'Data', 'Réseaux', 'Sécurité', 'Audiovisuel'];
 
-export const projects = [
+export type Project = {
+  id: number;
+  title: string;
+  description: string;
+  category: string;
+  image: string;
+  video?: string;
+  technologies: string[];
+  date: string;
+  github: string;
+  demo: string;
+};
+
+export const projects: Project[] = [
   {
     id: 7,
     title: 'Kobota Gestion',
@@ -218,6 +231,7 @@ export const projects = [
     description: "Captation vidéo et diffusion en direct de conférences et cérémonies. Mise en place de la sonorisation et des équipements AV.",
     category: 'Audiovisuel',
     image: '/projets/captation-live.jpeg',
+    video: '/projets/captation-live.mp4',
     technologies: ['Caméras pro', 'Système audio', 'Écrans LED', 'Vidéoprojecteur'],
     date: '2024',
     github: 'https://github.com/jiressekieme',

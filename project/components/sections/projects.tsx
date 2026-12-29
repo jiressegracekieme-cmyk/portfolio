@@ -18,6 +18,7 @@ const categoryIconMap: Record<string, LucideIcon> = {
 export function Projects() {
   const [filter, setFilter] = useState('Tous');
   const [failedImages, setFailedImages] = useState<number[]>([]);
+  const [failedVideos, setFailedVideos] = useState<number[]>([]);
   const filtered = filter === 'Tous' ? projects : projects.filter((p) => p.category === filter);
 
   return (
@@ -78,15 +79,29 @@ export function Projects() {
                           className="object-cover blur-2xl scale-110 opacity-40"
                           sizes="(max-width: 768px) 100vw, 400px"
                         />
-                        <Image
-                          src={project.image}
-                          alt={project.title}
-                          fill
-                          loading="lazy"
-                          onError={() => setFailedImages((failed) => [...failed, project.id])}
-                          className="z-10 object-contain object-center"
-                          sizes="(max-width: 768px) 100vw, 400px"
-                        />
+                        {project.video && !failedVideos.includes(project.id) ? (
+                          <video
+                            src={project.video}
+                            poster={project.image}
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                            preload="metadata"
+                            onError={() => setFailedVideos((failed) => [...failed, project.id])}
+                            className="absolute inset-0 h-full w-full object-cover object-center"
+                          />
+                        ) : (
+                          <Image
+                            src={project.image}
+                            alt={project.title}
+                            fill
+                            loading="lazy"
+                            onError={() => setFailedImages((failed) => [...failed, project.id])}
+                            className="z-10 object-contain object-center"
+                            sizes="(max-width: 768px) 100vw, 400px"
+                          />
+                        )}
                       </>
                     )}
                     <div className="absolute inset-0 z-20 bg-gradient-to-t from-dark-navy/80 via-transparent to-transparent" />
