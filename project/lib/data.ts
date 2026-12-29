@@ -462,7 +462,7 @@ export const blogPosts = [
     category: 'Réseaux',
     date: '5 Avr 2025',
     readTime: '11 min',
-    image: 'https://images.pexels.com/photos/2881232/pexels-photo-2881232.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/blog/cablage-reseau-rj45.jpeg',
     tags: ['Réseau', 'RJ45', 'Câblage'],
   },
   {
@@ -472,7 +472,7 @@ export const blogPosts = [
     category: 'Sécurité',
     date: '18 Mar 2025',
     readTime: '7 min',
-    image: 'https://images.pexels.com/photos/430208/pexels-photo-430208.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/blog/videosurveillance-ip-cctv.jpeg',
     tags: ['CCTV', 'IP', 'Sécurité'],
   },
   {
@@ -482,7 +482,7 @@ export const blogPosts = [
     category: 'Audiovisuel',
     date: '1 Mar 2025',
     readTime: '8 min',
-    image: 'https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/blog/captation-evenement-live.jpeg',
     tags: ['AV', 'Live', 'Captation'],
   },
 ];
